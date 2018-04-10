@@ -40,3 +40,74 @@ _Сценарий "Посещение сайта"_
  .2 Администратор принимает решение о разблокировке ресурса 
 
 ![](https://github.com/katerina10210/katerina.github.io/blob/master/use%20case.JPG)
+
+**Задание на модуль 2:**
+* Написание JSON-файла решения задачи
+* Проверка его работоспособности при помощи unit-теста
+
+###  JSON-файл решения задачи
+
+```
+{ "Request" : [
+{
+													
+	"uname":"Нижметдинов Р.А.", 							
+    "email":"r.nizmetdinov@stankin.ru",						
+    "Department":"ЦДКВК",									
+    "Reason":"Прошу разблокировать новостной ресурс"		
+},
+{
+	"uname":"Посяева М.Г.",
+    "email":"quality@stankin.ru",
+    "Department":"НИЧ",
+    "Reason":"Прошу разблокировать БД регистрации поставщиков"
+},
+{
+	"uname":"Петрова И.К.",
+    "email":"i.petrova@stankin.ru",
+    "Department":"Кафедра иностранных языков",
+    "Reason":"Прошу разблокировать сайт на английском языке"
+},
+{
+	"uname":"Позднеев Б.М.",
+    "email":"b.pozdneev@stankin.ru",
+    "Department":"Кафедра ИС",
+    "Reason":"Прошу разблокировать БД стандартов"
+},
+{
+	"uname":"Толок А.В.",
+    "email":"a.tolok@stankin.ru",
+    "Department":"Кафедра ИГ",
+    "Reason":"Прошу разблокировать соц.сеть"
+}
+]
+}
+```
+### Unit-тест
+```
+ <!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+</head>
+<body>
+<script type="text/javascript">
+var jsonString = 										
+ '{ ' +													
+'	 "uname":"Нижметдинов Р.А.", '						+	
+'    "email":"r.nizmetdinov@stankin.ru", '				+		
+'    "Department":"ЦДКВК",					'			+	
+'    "Reason":"Прошу разблокировать новостной ресурс" ' +
+'}';														
+
+
+ var Request = JSON.parse ( jsonString );
+alert ( Request.uname );
+alert ( Request.email );
+alert ( Request.Department );
+alert ( Request.Reason );
+</script>
+</body>
+</html>
+```
+    
